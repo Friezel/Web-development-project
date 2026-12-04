@@ -1,12 +1,14 @@
 import { EnvironmentInjector, Service,inject,signal, runInInjectionContext } from '@angular/core';
 import { Auth, createUserWithEmailAndPassword } from '@angular/fire/auth';
 import { User } from '@angular/fire/auth';
+import { Router } from '@angular/router';
 import { signInWithEmailAndPassword } from 'firebase/auth';
 
 @Service()
 export class AuthService {
     private auth = inject(Auth);
     private injector = inject(EnvironmentInjector);
+    private router = inject(Router);
     private user = signal<User | null>(null);
 
     signup(email:string,passwd:string):Promise<string>{
@@ -36,6 +38,10 @@ export class AuthService {
             )
         })
     }
-
+    logout(){
+        this.auth.signOut();
+        this.user.set(null);
+        this.router.navigate([''])
+    }
 
 }
