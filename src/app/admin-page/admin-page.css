@@ -1,7 +1,48 @@
-div{
+.topadmin{
     background-color: #19305C;
     color: white;
     display: flex;
     
     padding: 0.5%;
+}
+.aroundform{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2%;
+}
+form{
+    background-color: #19305C;
+    border-radius: 16px;
+    width: 80%;
+    padding: 2%;
+    font-family: Elise_Normal_Font;
+}
+.formItem{
+    background-color: white;
+    border-radius: 16px;
+    padding: 2%;
+    margin-bottom: 2%;
+}
+.formItem h1{
+    font-family: Elise_Fancy_Font;
+    font-size: 30px;
+    margin-bottom: 2%;
+}
+.formItem .itemlijst{
+    display: flex;
+    justify-content: space-between;
+}
+.formItem .itemlijst div{
+    background-color: #19305C;
+    color: white;
+    padding: 2%;
+    border-radius: 16px;
+}
+.formItem .itemlijst div h2{
+    font-size: 20px;
+    margin-bottom: 2%;
+}
+.wave{
+    width: 100%;
+    margin-bottom: -1%;
 }
