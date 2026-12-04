@@ -1,1 +1,15 @@
-
+<div>
+    <div>
+        <form (ngSubmit)="onSignup(f)" #f="ngForm">
+            <div class="formGroup">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" class="formControl" ngModel>
+            </div>
+            <div class="formGroup">
+                <label for="passwd">Wachtwoord</label>
+                <input type="password" id="passwd" name="passwd" class="formControl" ngModel>
+            </div>
+            <button type="submit">Registreer</button>
+        </form>
+    </div>
+</div>
