@@ -1,11 +1,13 @@
-import { EnvironmentInjector, Service,inject, runInInjectionContext } from '@angular/core';
+import { EnvironmentInjector, Service,inject,signal, runInInjectionContext } from '@angular/core';
 import { Auth, createUserWithEmailAndPassword } from '@angular/fire/auth';
-
+import { User } from '@angular/fire/auth';
+import { signInWithEmailAndPassword } from 'firebase/auth';
 
 @Service()
 export class AuthService {
     private auth = inject(Auth);
     private injector = inject(EnvironmentInjector);
+    private user = signal<User | null>(null);
 
     signup(email:string,passwd:string):Promise<string>{
         return runInInjectionContext(this.injector,()=>{
@@ -19,4 +21,21 @@ export class AuthService {
             });
         });
     }
+    login(email:string,passwd:string):Promise<boolean>{
+        return runInInjectionContext(this.injector,()=>{
+            return signInWithEmailAndPassword(this.auth,email,passwd)
+            .then(credential=>{
+                this.user.set(credential.user);
+                return true;
+            })
+            .catch(
+                error=>{
+                    console.log(error);
+                    return false;
+                }
+            )
+        })
+    }
+
+
 }
