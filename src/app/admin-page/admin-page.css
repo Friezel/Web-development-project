@@ -67,3 +67,8 @@ button{
     padding: 1.2%;
     font-family: Elise_Normal_font !important;
 }
+button:hover{
+    color: #19305C;
+    background-color: white;
+    border: 1px solid #19305C;
+}

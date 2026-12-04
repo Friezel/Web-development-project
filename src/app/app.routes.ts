@@ -1,8 +1,10 @@
 import { Routes } from '@angular/router';
 import { HomePage } from './home-page/home-page';
 import { AdminPage } from './admin-page/admin-page';
+import { Signup } from './auth/signup/signup';
 
 export const routes: Routes = [
     {path:'',component: HomePage},
-    {path:'admin',component: AdminPage}
+    {path:'admin',component: AdminPage},
+    {path:'signup',component:Signup}
 ];
