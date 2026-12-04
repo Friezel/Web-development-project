@@ -2,7 +2,7 @@ import { EnvironmentInjector, Service,inject,signal, runInInjectionContext, comp
 import { Auth, createUserWithEmailAndPassword } from '@angular/fire/auth';
 import { User } from '@angular/fire/auth';
 import { Router } from '@angular/router';
-import { signInWithEmailAndPassword } from 'firebase/auth';
+import { onAuthStateChanged,signInWithEmailAndPassword } from 'firebase/auth';
 
 @Service()
 export class AuthService {
