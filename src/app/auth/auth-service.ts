@@ -1,4 +1,4 @@
-import { EnvironmentInjector, Service,inject,signal, runInInjectionContext } from '@angular/core';
+import { EnvironmentInjector, Service,inject,signal, runInInjectionContext, computed } from '@angular/core';
 import { Auth, createUserWithEmailAndPassword } from '@angular/fire/auth';
 import { User } from '@angular/fire/auth';
 import { Router } from '@angular/router';
@@ -10,6 +10,21 @@ export class AuthService {
     private injector = inject(EnvironmentInjector);
     private router = inject(Router);
     private user = signal<User | null>(null);
+    isLoggedIn = computed(()=>this.user()!=null);
+
+    private ready:Promise<void>;
+
+    constructor(){
+        this.ready = new Promise<void>(resolve=>{
+            onAuthStateChanged(this.auth,user=>{
+                this.user.set(user);
+                resolve();
+            });
+        });
+    }
+    whenReady():Promise<void>{
+        return this.ready;
+    }
 
     signup(email:string,passwd:string):Promise<string>{
         return runInInjectionContext(this.injector,()=>{
