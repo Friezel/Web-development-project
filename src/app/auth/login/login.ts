@@ -1,10 +1,10 @@
 import { Component,inject,signal } from '@angular/core';
 import { AuthService } from '../auth-service';
 import { Router } from '@angular/router';
-import { NgForm } from '@angular/forms';
+import { FormsModule,NgForm } from '@angular/forms';
 
 @Component({
-  imports: [],
+  imports: [FormsModule],
   selector: 'app-login',
   styleUrl: './login.css',
   templateUrl: './login.html',
