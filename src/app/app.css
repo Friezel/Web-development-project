@@ -1,0 +1,13 @@
+
+@font-face {
+    font-family: 'Elise_Fancy_Font';
+    src: url("/font/EduNSWACTCursive-VariableFont_wght.ttf");
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Elise_Normal_Font';
+    src: url("/font/VarelaRound-Regular.ttf");
+    font-weight: normal;
+    font-style: normal;
+}

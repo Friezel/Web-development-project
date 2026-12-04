@@ -1,0 +1,44 @@
+div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: fit-content;
+    margin-left: 5%;
+}
+img{
+    width: 90%;
+    margin: -10%;
+}
+h1{
+    font-family: Elise_Fancy_font;
+    font-size: 2.2em;
+    position: relative;
+    z-index: 2;
+    color: #19305C;
+}
+.wave{
+    z-index: 1;
+    width: 10em;
+    height: auto;
+    position: relative;
+    margin-top: -10%;
+}
+.rectSVG{
+    width: 100%; 
+    height: 100%;
+    fill: #ffffff;
+    transform-origin: right; 
+    animation: waveMotion 1s forwards;
+    
+}
+
+
+@keyframes waveMotion {
+    0% {
+        transform: translateY(30px) scaleX(1);
+    }
+    100% {
+        transform: translateY(30px) scaleX(0);
+    }
+}

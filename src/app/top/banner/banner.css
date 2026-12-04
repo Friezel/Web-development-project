@@ -1,0 +1,19 @@
+.allaround{
+    width: 100%;
+    
+}
+img{
+   width: 100%;
+}
+.textbackground{
+    background-color: #19305C;
+    width: 100%;
+}
+h1{
+    text-align: center;
+    color: white;
+    background-color: #19305C;
+    padding-bottom: 2%;
+    font-size: 50px;
+    font-family: Elise_Fancy_Font;
+}

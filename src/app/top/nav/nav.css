@@ -1,0 +1,14 @@
+div{
+    display: flex;
+    justify-content: space-around;
+}
+a{
+    color: white;
+    text-decoration: none;    
+    font-family: 'Elise_Normal_Font';
+    font-size: 20px;
+}
+a:hover{
+    text-decoration: underline;
+    text-decoration-style: wavy;
+}

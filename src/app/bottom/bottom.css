@@ -1,0 +1,57 @@
+.wave{
+    width: 100%;
+    margin-bottom: -1%;
+}
+
+.bottom{
+    background-color: #19305C;
+    padding: 2%;
+    display: flex;
+    align-items: center;
+}
+.bottom h1,h2,p{
+    color: white;
+}
+.kaart{
+    width: 40%;
+    border-radius: 16px;
+    overflow: hidden;
+}
+.info{
+    width: 40%;
+    color: white;
+    font-family: Elise_Normal_font;
+    padding: 2%;
+}
+.info ul{
+    margin-bottom: 5%;
+}
+.info li{
+    font-size: 1.3em;
+    margin-top: 1%;
+}
+.extra{
+    list-style-type: disc;
+    margin-left: 3%;
+    margin-top: 1%;
+}
+.handtekening{
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.handtekening div{
+    margin-top: 5%;
+}
+.socials{
+    margin-bottom: 5%;
+}
+.handtekening ul{
+    color: white;
+    font-family: Elise_Normal_font;
+    font-size: 1.3em;
+}
+.handtekening ul li{
+    margin-bottom: 1.2%;
+}

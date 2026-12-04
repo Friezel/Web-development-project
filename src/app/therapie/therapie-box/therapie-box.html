@@ -1,0 +1,32 @@
+
+@if (dir=="left") {
+    <div class="allaround">
+        <div class="title" [class.left]="dir=='left'">
+            <h1 [innerHTML]="title"></h1>
+        </div>
+        <div class="list" [class.left]="dir=='left'">
+            <ul>
+                @for (item of list; track $index) {
+                    <li [innerHTML]="item"></li>
+                }
+            </ul>
+        </div>
+    </div>
+}
+@else {
+    <div class="allaround">
+        <div class="list" [class.right]="dir!=='left'">
+            <ul>
+                @for (item of list; track $index) {
+                    <li [innerHTML]="item"></li>
+                }
+            </ul>
+        </div>
+        <div class="title" [class.right]="dir!=='left'">
+            <h1 [innerHTML]="title"></h1>
+        </div>
+    </div>
+}
+
+
+

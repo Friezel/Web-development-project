@@ -1,0 +1,14 @@
+div{
+    background-color: #19305C;
+    color: white;
+    display: flex;
+    
+    padding: 0.5%;
+}
+app-logo{
+    width: 50%;
+}
+app-nav{
+    width: 50%;
+    margin-top: 3%;
+}
