@@ -1,8 +1,12 @@
 import { Component, signal } from '@angular/core';
-import { RouterModule } from '@angular/router';
+import { Top } from './top/top';
+import { Therapie } from './therapie/therapie';
+import { Tarieven } from './tarieven/tarieven';
+import { Contact } from './contact/contact';
+import { Bottom } from './bottom/bottom';
 
 @Component({
-  imports: [RouterModule],
+  imports: [Top,Therapie,Tarieven,Contact,Bottom],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
