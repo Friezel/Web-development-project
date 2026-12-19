@@ -1,41 +1,71 @@
 <app-tussentitel>Contact</app-tussentitel>
 <div class="contact" >
-    <form action="" method="POST" onsubmit="">
+    <form [formGroup]="contactform" (ngSubmit)="onSubmit()">
         <ul>
             <li>
                 <label for="achternaam">Naam kind*</label>
-                <input type="text"  name="achternaam"/>
+                <input type="text"  name="achternaam" formControlName="achternaam"/>
+                @if(!achternaam.valid && achternaam.touched){
+                    <span style="color: red;">
+                        Er zit een fout in dit vak.
+                    </span>
+                }
             </li>
             <li>
                 <label for="voornaam">Voornaam kind*</label>
-                <input type="text"  name="voornaam"/>
+                <input type="text"  name="voornaam" formControlName="voornaam"/>
+                @if(!voornaam.valid && voornaam.touched){
+                    <span style="color: red;">
+                        Er zit een fout in dit vak.
+                    </span>
+                }
             </li>
             <li>
                 <label for="geboortedatum">Geboortedatum van het kind*</label>
-                <input type="date"  name="geboortedatum"/>
+                <input type="date"  name="geboortedatum" formControlName="geboortedatum"/>
             </li>
             <li>
                 <label for="achternaam_ouder">Naam van de ouder*</label>
-                <input type="text"  name="achternaam_ouder"/>
+                <input type="text"  name="achternaam_ouder" formControlName="achternaam_ouder"/>
+                @if(!achternaam_ouder.valid && achternaam_ouder.touched){
+                    <span style="color: red;">
+                        Er zit een fout in dit vak.
+                    </span>
+                }
             </li>
             <li>
                 <label for="voornaam_ouder">Voornaam van de ouder*</label>
-                <input type="text"  name="voornaam_ouder"/>
+                <input type="text"  name="voornaam_ouder" formControlName="voornaam_ouder"/>
+                @if(!voornaam_ouder.valid && voornaam_ouder.touched){
+                    <span style="color: red;">
+                        Er zit een fout in dit vak.
+                    </span>
+                }
             </li>
             <li>
                 <label for="Telefoonnummer1">Telefoonnummer van de ouder*</label>
-                <input type="text"  name="telefoonnummer"/>
+                <input type="text"  name="telefoonnummer" formControlName="telefoonnummer"/>
+                @if(!telefoonnummer.valid && telefoonnummer.touched){
+                    <span style="color: red;">
+                        Er zit een fout in dit vak.
+                    </span>
+                }
             </li>
             <li>
                 <label for="email_ouder">E-mailadres van de ouder*</label>
-                <input type="text"  name="email_ouder"/>
+                <input type="text"  name="email_ouder" formControlName="email_ouder"/>
+                @if(!email_ouder.valid && email_ouder.touched){
+                    <span style="color: red;">
+                        Er zit een fout in dit vak.
+                    </span>
+                }
             </li>
             <li>
                 <label for="Beschrijving">Omschrijf kort de hulpvraag, waarom neem je contact op met een stottertherapeute?*</label>
-                <textarea  name="beschrijving"></textarea>
+                <textarea  name="beschrijving" formControlName="beschrijving"></textarea>
             </li>
             <li class="termsLi">
-                <input type="checkbox" />
+                <input type="checkbox"/>
                 <label for="terms" >Ik ga akkoord dat Elise De Borger me contacteert via bovenstaande gegevens.*</label>
             </li>
             <li>
@@ -44,11 +74,8 @@
             <li>
                 <p>*Gelieve alle verplichte velden correct in te vullen</p>
             </li>
-            <li>
-                <div class="g-recaptcha" id="recaptcha" data-sitekey="6LdKHlIsAAAAABlaUeZ_I0EWzhSgMyMve2l5oac_"></div>
-            </li>
             
         </ul>
-        <button>Verstuur</button>
+        <button type="submit" [disabled]="!contactform.valid">Verstuur</button>
     </form>
 </div>
