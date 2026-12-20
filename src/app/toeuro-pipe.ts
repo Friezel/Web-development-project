@@ -8,6 +8,6 @@ export class ToeuroPipe implements PipeTransform {
     if(!value){
       return null;
     }
-    return value.toString()+" &#8364";
+    return "€"+value.toString();
   }
 }

@@ -2,6 +2,8 @@
     width: 100%;
     max-width: 400px;
     margin: 2%;
+    user-select: none;
+    cursor: pointer;
 }
 .imgbox{
     display: flex;
