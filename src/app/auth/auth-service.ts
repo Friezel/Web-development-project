@@ -25,6 +25,10 @@ export class AuthService {
     whenReady():Promise<void>{
         return this.ready;
     }
+    getUserName():string|null{
+        const currentUser = this.user();
+        return currentUser?.email ?? null;
+    }
 
     signup(email:string,passwd:string):Promise<string>{
         return runInInjectionContext(this.injector,()=>{
