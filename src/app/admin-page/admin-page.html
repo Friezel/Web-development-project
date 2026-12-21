@@ -7,34 +7,34 @@
 <app-banner>Admin Pagina van {{user()}}</app-banner>
 <app-tussentitel>Prijzen</app-tussentitel>
 <div class="aroundform">
-    <form action="">
+    <form (ngSubmit)="onSubmit(f)" #f="ngForm">
         <div class="formItem">
             <h1>Aanvangsbilan</h1>
             <div class="itemlijst">
                 <div>
                     <h2>Honorarium</h2>
-                    <input type="number">
+                    <input type="number" name="aanvanghon" ngModel>
                 </div>
                 <div>
                     <h2>Tussenkomst</h2>
                     <div>
                         <h3>Normaal</h3>
-                        <input type="number">
+                        <input type="number" name="aanvangtus" ngModel>
                     </div>
                     <div>
                         <h3>Verhoogde tegemoedkoming</h3>
-                        <input type="number">
+                        <input type="number" name="aanvangtusverh" ngModel>
                     </div>
                 </div>
                 <div>
                     <h2>Remgeld patiënt</h2>
                     <div>
                         <h3>Normaal</h3>
-                        <input type="number">
+                        <input type="number" name="aanvangrem" ngModel>
                     </div>
                     <div>
                         <h3>Verhoogde tegemoedkoming</h3>
-                        <input type="number">
+                        <input type="number" name="aanvangremverh" ngModel>
                     </div>
                 </div>
             </div>
@@ -44,28 +44,28 @@
             <div class="itemlijst">
                 <div>
                     <h2>Honorarium</h2>
-                    <input type="number">
+                    <input type="number" name="evalhon" ngModel>
                 </div>
                 <div>
                     <h2>Tussenkomst</h2>
                     <div>
                         <h3>Normaal</h3>
-                        <input type="number">
+                        <input type="number" name="evaltus" ngModel>
                     </div>
                     <div>
                         <h3>Verhoogde tegemoedkoming</h3>
-                        <input type="number">
+                        <input type="number" name="evaltusverh" ngModel>
                     </div>
                 </div>
                 <div>
                     <h2>Remgeld patiënt</h2>
                     <div>
                         <h3>Normaal</h3>
-                        <input type="number">
+                        <input type="number" name="evalrem" ngModel>
                     </div>
                     <div>
                         <h3>Verhoogde tegemoedkoming</h3>
-                        <input type="number">
+                        <input type="number" name="evalremverh" ngModel>
                     </div>
                 </div>
             </div>
@@ -76,28 +76,28 @@
             <div class="itemlijst">
                 <div>
                     <h2>Honorarium</h2>
-                    <input type="number">
+                    <input type="number" name="behdertighon" ngModel>
                 </div>
                 <div>
                     <h2>Tussenkomst</h2>
                     <div>
                         <h3>Normaal</h3>
-                        <input type="number">
+                        <input type="number" name="behdertigtus" ngModel>
                     </div>
                     <div>
                         <h3>Verhoogde tegemoedkoming</h3>
-                        <input type="number">
+                        <input type="number" name="behdertigtusverh" ngModel>
                     </div>
                 </div>
                 <div>
                     <h2>Remgeld patiënt</h2>
                     <div>
                         <h3>Normaal</h3>
-                        <input type="number">
+                        <input type="number" name="behdertigrem" ngModel>
                     </div>
                     <div>
                         <h3>Verhoogde tegemoedkoming</h3>
-                        <input type="number">
+                        <input type="number" name="behdertigremverh" ngModel>
                     </div>
                 </div>
             </div>
@@ -108,28 +108,28 @@
             <div class="itemlijst">
                 <div>
                     <h2>Honorarium</h2>
-                    <input type="number">
+                    <input type="number" name="behzestighon" ngModel>
                 </div>
                 <div>
                     <h2>Tussenkomst</h2>
                     <div>
                         <h3>Normaal</h3>
-                        <input type="number">
+                        <input type="number" name="behzestigtus" ngModel>
                     </div>
                     <div>
                         <h3>Verhoogde tegemoedkoming</h3>
-                        <input type="number">
+                        <input type="number" name="behzestigtusverh" ngModel>
                     </div>
                 </div>
                 <div>
                     <h2>Remgeld patiënt</h2>
                     <div>
                         <h3>Normaal</h3>
-                        <input type="number">
+                        <input type="number" name="behzestigrem" ngModel>
                     </div>
                     <div>
                         <h3>Verhoogde tegemoedkoming</h3>
-                        <input type="number">
+                        <input type="number" name="behzestigremverh" ngModel>
                     </div>
                 </div>
             </div>
@@ -139,28 +139,28 @@
             <div class="itemlijst">
                 <div>
                     <h2>Honorarium</h2>
-                    <input type="number">
+                    <input type="number" name="indivhon" ngModel>
                 </div>
                 <div>
                     <h2>Tussenkomst</h2>
                     <div>
                         <h3>Normaal</h3>
-                        <input type="number">
+                        <input type="number" name="indivtus" ngModel>
                     </div>
                     <div>
                         <h3>Verhoogde tegemoedkoming</h3>
-                        <input type="number">
+                        <input type="number" name="indivtusverh" ngModel>
                     </div>
                 </div>
                 <div>
                     <h2>Remgeld patiënt</h2>
                     <div>
                         <h3>Normaal</h3>
-                        <input type="number">
+                        <input type="number" name="indivrem" ngModel>
                     </div>
                     <div>
                         <h3>Verhoogde tegemoedkoming</h3>
-                        <input type="number">
+                        <input type="number" name="indivremverh" ngModel>
                     </div>
                 </div>
             </div>
@@ -170,34 +170,34 @@
             <div class="itemlijst">
                 <div>
                     <h2>Honorarium</h2>
-                    <input type="number">
+                    <input type="number" name="collecthon" ngModel>
                 </div>
                 <div>
                     <h2>Tussenkomst</h2>
                     <div>
                         <h3>Normaal</h3>
-                        <input type="number">
+                        <input type="number" name="collecttus" ngModel>
                     </div>
                     <div>
                         <h3>Verhoogde tegemoedkoming</h3>
-                        <input type="number">
+                        <input type="number" name="collecttusverh" ngModel>
                     </div>
                 </div>
                 <div>
                     <h2>Remgeld patiënt</h2>
                     <div>
                         <h3>Normaal</h3>
-                        <input type="number">
+                        <input type="number" name="collectrem" ngModel>
                     </div>
                     <div>
                         <h3>Verhoogde tegemoedkoming</h3>
-                        <input type="number">
+                        <input type="number" name="collectremverh" ngModel>
                     </div>
                 </div>
             </div>
         </div>
         <div>
-            <button>Update prijzen</button>
+            <button type="submit">Update prijzen</button>
         </div>
     </form>
 </div>

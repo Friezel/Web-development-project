@@ -1,4 +1,5 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
+import { Router } from '@angular/router';
 
 @Component({
   imports: [],
@@ -7,9 +8,9 @@ import { Component } from '@angular/core';
   templateUrl: './logo.html',
 })
 export class Logo {
-  m_width:number=100
-
-  ngOnInit(){
-
+  router = inject(Router)
+  
+  onClickLogo():void{
+    this.router.navigate(['/']);
   }
 }
