@@ -23,7 +23,7 @@ export class Login {
     }
     else{
       this.invalidLogin.set(false);
-      this.router.navigate(['admin']);
+      this.router.navigate(['login/signup']);
     }
   }
 }

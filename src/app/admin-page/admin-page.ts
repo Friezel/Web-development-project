@@ -113,4 +113,7 @@ export class AdminPage implements OnInit,CanComponentDeactivate {
     }
     return true;
   }
+  onLazyLoadingButtonClicked():void{
+    this.router.navigate(['/admin/lazyloading']);
+  }
 }

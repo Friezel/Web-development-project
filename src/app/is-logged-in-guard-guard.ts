@@ -1,8 +1,8 @@
-import { CanActivateFn, Router } from '@angular/router';
+import { CanActivateFn, CanMatchFn, Router } from '@angular/router';
 import { AuthService } from './auth/auth-service';
 import { inject } from '@angular/core';
 
-export const isLoggedInGuardGuard: CanActivateFn = async (route, state) => {
+export const isLoggedInGuardGuard: CanMatchFn = async (route, state) => {
   const authservice = inject(AuthService)
   const router = inject(Router);
   

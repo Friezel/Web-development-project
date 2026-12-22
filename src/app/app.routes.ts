@@ -1,6 +1,5 @@
 import { Routes } from '@angular/router';
 import { HomePage } from './home-page/home-page';
-import { AdminPage } from './admin-page/admin-page';
 import { Signup } from './auth/signup/signup';
 import { Login } from './auth/login/login';
 import { loggedInGuard } from './logged-in-guard';
@@ -11,7 +10,10 @@ import { leavePageGuardGuard } from './leave-page-guard-guard';
 
 export const routes: Routes = [
     {path:'',component: HomePage},
-    {path:'admin/:name',component: AdminPage,canActivate:[loggedInGuard],canDeactivate:[leavePageGuardGuard]},
+    {
+        path:'admin',
+        canMatch: [loggedInGuard],
+        loadChildren:()=>import("./admin-page/admin.routes").then((m)=>m.adminroutes)},
     {path:'login',component:Login,canActivate:[isLoggedInGuardGuard]},
     {path:'login/signup',component:Signup,canActivate:[isLoggedInGuardGuard]},
     {path: '**', component: PageNotFound}
