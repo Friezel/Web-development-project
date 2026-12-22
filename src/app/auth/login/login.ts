@@ -1,10 +1,10 @@
 import { Component,inject,signal } from '@angular/core';
 import { AuthService } from '../auth-service';
 import { Router } from '@angular/router';
-import { FormsModule,NgForm } from '@angular/forms';
+import { FormBuilder, FormGroup, FormsModule, NgForm, ReactiveFormsModule } from '@angular/forms';
 
 @Component({
-  imports: [FormsModule],
+  imports: [FormsModule, ReactiveFormsModule],
   selector: 'app-login',
   styleUrl: './login.css',
   templateUrl: './login.html',
@@ -13,6 +13,7 @@ export class Login {
   private authService = inject(AuthService);
   private router = inject(Router);
   invalidLogin = signal(false);
+  private fb = inject(FormBuilder);
 
   async onLogin(form:NgForm){
     const email = form.value.email;
