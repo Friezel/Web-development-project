@@ -9,15 +9,16 @@ import { Observable } from 'rxjs';
 import { FormsModule, NgForm } from '@angular/forms';
 import { Tarief } from '../tarief';
 import { DatabaseService } from '../database-service';
+import { MakeHeader } from '../make-header';
 
 @Component({
-  imports: [Banner, Logo, Tussentitel,FormsModule],
+  imports: [Banner, Logo, Tussentitel,FormsModule,MakeHeader],
   selector: 'app-admin-page',
   styleUrl: './admin-page.css',
   templateUrl: './admin-page.html',
 })
 export class AdminPage implements OnInit,CanComponentDeactivate {
-  private authService = inject(AuthService);
+  readonly authService = inject(AuthService);
   private route = inject(ActivatedRoute);
   private router =inject(Router);
   backendserver = inject(DatabaseService);

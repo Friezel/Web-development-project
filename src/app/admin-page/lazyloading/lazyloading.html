@@ -2,4 +2,11 @@
     <app-logo/>
 </div>
 <app-banner>Lazy loading demo pagina</app-banner>
-
+<div class="input">
+    <input type="file" id="upload_file" #fileinput hidden (change)="selectFile($event)">
+    <button (click)="fileinput.click()">Upload a file</button>
+</div>
+<app-tussentitel>Files</app-tussentitel>
+<div class="output">
+    
+</div>
