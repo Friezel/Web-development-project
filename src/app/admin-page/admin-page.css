@@ -67,9 +67,14 @@ button{
     font-size: 1.2em;
     padding: 1.2%;
     font-family: Elise_Normal_font !important;
+    margin-right: 2%;
 }
 button:hover{
     color: #19305C;
     background-color: white;
     border: 1px solid #19305C;
+}
+.buttoncontainer{
+    display: flex;
+    align-items: center;
 }
